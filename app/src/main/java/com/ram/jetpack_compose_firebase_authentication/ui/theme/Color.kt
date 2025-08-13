@@ -2,6 +2,9 @@ package com.ram.jetpack_compose_firebase_authentication.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
+val lightGrey = Color(0xFFE5E5E6)
+
+
 val Purple80 = Color(0xFFD0BCFF)
 val PurpleGrey80 = Color(0xFFCCC2DC)
 val Pink80 = Color(0xFFEFB8C8)

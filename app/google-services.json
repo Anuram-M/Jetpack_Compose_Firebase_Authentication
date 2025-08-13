@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79406537637",
+    "project_id": "jetpack-authentication",
+    "storage_bucket": "jetpack-authentication.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79406537637:android:8f48e2caf7e933f9ed664c",
+        "android_client_info": {
+          "package_name": "com.ram.jetpack_compose_firebase_authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB98xDTTHOeG4ACl25P1wTKwGAMaBQF2SE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
